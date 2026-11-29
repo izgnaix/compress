@@ -1,3 +1,10 @@
+# compress
+
+## dependencies
+* cwebp
+```bash
+https://developers.google.com/speed/webp/docs/cwebp?hl=zh-cn
+```
 This is a Kotlin Multiplatform project targeting Android, iOS, Desktop (JVM).
 
 * [/iosApp](./iosApp/iosApp) contains an iOS application. Even if you’re sharing your UI with Compose Multiplatform,

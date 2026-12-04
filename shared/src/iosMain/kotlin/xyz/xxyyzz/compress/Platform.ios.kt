@@ -1,5 +1,6 @@
 package xyz.xxyyzz.compress
 
+import platform.Foundation.NSBundle
 import platform.UIKit.UIDevice
 
 class IOSPlatform: Platform {
@@ -7,3 +8,6 @@ class IOSPlatform: Platform {
 }
 
 actual fun getPlatform(): Platform = IOSPlatform()
+
+actual fun getExecutableDirectory(): String =
+    NSBundle.mainBundle.bundlePath

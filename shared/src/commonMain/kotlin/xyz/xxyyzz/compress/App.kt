@@ -31,8 +31,9 @@ fun App() {
                 .fillMaxSize(),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
+            val txt = getExecutableDirectory()
             Button(onClick = { showContent = !showContent }) {
-                Text("点击我！")
+                Text("点击我！$txt")
             }
             AnimatedVisibility(showContent) {
                 val greeting = remember { Greeting().greet() }

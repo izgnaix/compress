@@ -1,0 +1,5 @@
+cmake-build-debug
+./build
+webpbatch.ilk
+webpbatch.pdb
+test*
